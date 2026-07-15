@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a focused improvement that fits this project
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user problem cannot be solved well with the current behavior?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the behavior and success criteria, not only an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Existing workflows, workarounds, or related repositories you evaluated.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and compatibility
+      description: Who benefits, what changes, and what existing behavior must remain compatible?
